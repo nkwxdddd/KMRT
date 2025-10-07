@@ -1,0 +1,150 @@
+.opt_Container{
+    background-color:  #F9FAFB	;
+    padding-top: 2rem;
+}
+
+.opt_Container h2{
+    font-size: 2rem;
+    color: #1F2937;
+    padding: 30px 40px;
+}
+
+
+.optBox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.optContent1, .optContent2, .optContent3{
+    width: 30%;
+    height: 300px;
+    margin: 20px;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background images for each option content */
+
+.optContent1{
+    background-image: url('/assets/optionPic4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.optContent2{
+    background-image: url('/assets/optionPic3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.optContent3{
+    background-image: url('/assets/optionPic2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling for hover effects */
+
+.optContent1:hover, .optContent2:hover, .optContent3:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* Styling for the description text */
+
+.optDesc{
+    display: block;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5);                   /* 0.5 = 50% transparency */ 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    width: 80%;
+    max-width: 400px;
+}
+.optDesc h4{
+    font-size: 1.2rem;
+    color: #1F2937;
+    margin-bottom: 10px;
+}
+
+.optDesc span{
+    font-size: 1rem;
+    color: #222427;
+}
+
+.optBtn{
+    background-color: #4F46E5; /* Indigo-600 */
+    color: white;
+    padding: 10px 20px;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Styling for the button container */
+
+.optBtn:hover{
+    background-color: #4338CA; /* Indigo-700 */
+}
+
+
+
+/*----------- Responsive Styles -------------*/
+
+
+/* Small screens: mobile */
+
+@media (max-width: 600px) {
+    .optBox {
+        flex-direction: column;
+        align-items: center;
+    }
+    .optContent1, .optContent2, .optContent3 {
+        width: 90%;
+    }
+    .optDesc {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+
+/* Medium screens: tablets */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .optBox {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .optContent1, .optContent2, .optContent3 {
+        width: 90%;
+    }
+
+    .optDesc {
+        width: 100%;
+        max-width: none;
+    }
+    
+}
+
+
+

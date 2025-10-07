@@ -1,0 +1,224 @@
+.heroContainer {
+    position: relative;        /* Position relative for absolute children */
+    width: 100%;              /* Full width */
+    height: 100vh;           /* Full viewport height */
+    overflow: hidden;        /* Hide overflow */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.videoContainer {
+    position: absolute;       /* Position absolute for full coverage */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;             /* Behind other content */
+    pointer-events: none; /* Disable pointer events for video */
+}
+
+/* Individual Video Styling */
+.video {
+    position: absolute;       /* Position absolute for full coverage */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* Cover the entire area */
+    opacity: 0;            /* Semi-transparent */
+    transition: opacity 0.5s ease-in-out;        /* Smooth transition */
+    z-index: 0;             /* Behind other content */
+}
+
+.active{
+    opacity: 1;              /* Fully visible when active */
+    z-index: 1;             /* Bring to front */
+}
+
+.overlay {
+    position: absolute;       /* Position absolute for full coverage */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent overlay */
+    z-index: 2;             /* Above the video */
+    pointer-events: none; /* Disable pointer events for overlay */
+}
+
+/* Booking Form Styles */
+
+.bookingForm {
+    position: absolute;       /* Position absolute for full coverage */
+    z-index: 3;             /* Above the overlay */
+    padding: 2rem;          /* Padding for spacing */
+    margin: 0 auto;        /* Center horizontally */
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+    border-radius: 12px;
+    max-width: 800px;        /* Limit width */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);        /* Subtle shadow for depth */
+    display: flex;          /* Flexbox for layout */
+    flex-direction: column; /* Column layout */
+    align-items: center;    /* Center items */
+    left: 50%;          /* Center horizontally */
+    transform: translateX(-50%); /* Translate to center */
+    bottom: 3%;      /* Position above the bottom */
+    width: 90%;          /* Full width with padding */
+}
+
+.title {
+    display: flex;          /* Flexbox for layout */
+    align-items: center;    /* Center items vertically */
+    font-size: 2rem;       /* Font size for title */
+    font-weight: bold;      /* Bold text */
+    color: #333;           /* Dark text color */
+    margin-bottom: 1.5rem;   /* Spacing below title */
+    gap: 0.5rem;         /* Space between text and icon */
+}
+
+.icon{
+    vertical-align: middle; /* Align icon vertically */
+}
+
+/* Form Grid Layout */
+
+.formContent {
+    display: flex;
+    flex-wrap: wrap;       /* Allow wrapping of form elements */
+    justify-content: center; /* Center items */
+    gap: 1rem;            /* Space between form elements */
+    width: 100%;          /* Full width */
+}
+
+.formGroup {
+   display: flex;
+   flex-direction: column; /* Column layout for form groups */ 
+   flex: 1  1 200px; /* Flex-grow, flex-shrink, and base width */
+   min-width: 200px; /* Minimum width for form groups */
+
+}
+
+.formGroup label {
+    margin-bottom: 0.5rem; /* Spacing below label */
+    font-weight: bold;     /* Bold text for labels */
+}
+
+.formGroup input,
+.formGroup select {
+    padding: 0.5rem; /* Padding for input fields */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    font-size: 1rem; /* Font size for input fields */
+    outline: none; /* Remove outline on focus */
+    transition: border-color 0.3s ease; /* Smooth border color transition */
+    &:focus {
+        border-color: #007bff; /* Change border color on focus */
+    }
+    background-color:  #f9f9f9; /* Light background color */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+    width: 100%; /* Full width for input fields */
+    
+}
+
+.formGroup input[type="submit"] {
+    background-color: #007bff; /* Primary button color */
+    color: white; /* White text */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-weight: bold; /* Bold text for submit button */
+    margin-top: 1rem; /* Spacing above submit button */
+    &:hover {
+        background-color: #0056b3; /* Darker shade on hover */
+    }
+    transition: background-color 0.3s ease; /* Smooth background color transition */
+    border: none; /* Remove border */
+    padding: 0.75rem 1.5rem; /* Padding for submit button   */
+    border-radius: 4px; /* Rounded corners for submit button */
+    cursor: pointer; /* Pointer cursor on hover */  
+}
+
+.formGroup input[type="submit"]:disabled {
+    background-color: #ccc; /* Gray background for disabled button */
+    cursor: not-allowed; /* Not-allowed cursor for disabled button */
+}
+
+.terms {
+    margin-top: 1rem; /* Spacing above terms and conditions */
+    font-size: 0.875rem; /* Smaller font size for terms */
+    color: #666; /* Gray text color for terms */
+}
+
+
+.submitButton {
+    background-color: #007bff; /* Primary button color */
+    color: white; /* White text */
+    padding: 0.75rem 1.5rem; /* Padding for submit button */
+    border: none; /* Remove border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-weight: bold; /* Bold text for submit button */
+    transition: background-color 0.3s ease; /* Smooth background color transition */
+}
+
+.link {
+    color: #007bff; /* Primary link color */
+    text-decoration: none; /* Remove underline */
+    &:hover {
+        text-decoration: underline; /* Underline on hover */
+    }
+}
+
+
+.message {
+    margin-top: 1rem; /* Spacing above message */
+    font-size: 1rem; /* Font size for message */
+    color: #28a745; /* Green text color for success message */
+    font-weight: bold; /* Bold text for message */
+}
+
+/*--- Responsive Styles ---*/
+
+/* Small screens: mobile */
+
+@media (max-width: 600px) {
+    .bookingForm {
+        padding: 1rem;
+        width: 95%; /* Full width with padding */
+        bottom: 2%;
+    }
+
+    .title {
+        font-size: 1.3rem; /* Smaller title font size */
+        margin-bottom: 1rem; /* Reduced spacing below title */
+        flex-direction: column; /* Stack title and icon vertically */
+        gap: 0.3rem; /* Reduced space between text and icon */
+    }
+
+    .formContent {
+        flex-direction: column; /* Stack form elements vertically */
+        align-items: stretch; /* Stretch form elements to full width */
+    }
+
+    .formGroup {
+        flex: 1 1 100%; /* Full width for form groups */
+        min-width: 100%; /* Minimum width for form groups */
+    }
+}
+
+
+/* Medium screens: tablets */
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .bookingForm {
+        width: 95%; /* Full width with padding */
+        padding: 1.5rem; /* Padding for spacing */
+    }
+
+    
+    .formGroup {
+        flex: 1 1 45%; /* Flex-grow, flex-shrink, and base width */
+    }
+}
+
+
+
+

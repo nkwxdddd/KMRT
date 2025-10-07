@@ -1,0 +1,146 @@
+.subsContainer{
+    background-color: white;
+    padding-top: 2rem;
+}
+
+.subsBox{
+    width: 100%;
+    height: 100%;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.subsContent{
+    margin-left: 10rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.subsContent h2{
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    margin-top: 1rem;
+    text-align: left;  
+}
+
+.subsContent p{
+    font-size: 1.2rem;
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+.subsBtnContainer{
+    margin-top: 2rem;
+}
+
+.subsButton{
+   font-weight: bold; 
+   padding: 14px;
+   background-color: #333;
+   color: white;
+   border-radius: 10px 5px 25px;
+   border: none;
+   font-size: 1.2rem;
+}
+
+.subsButton:hover{
+    background-color: #555;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+
+.subsImg{
+    border-radius: 10px 20px 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 100%;
+
+}
+
+
+
+/*----------- Responsive Styles -------------*/
+
+
+/* Small screens: mobile */
+
+@media (max-width: 600px) {
+    .subsBox{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .subsContent{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .subsContent h2{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .subsContent p{
+        font-size: 1rem;
+    }
+
+    .subsBtnContainer{
+        margin-top: 1rem;
+    }
+
+    .subsButton{
+        width: 100%;
+        padding: 12px;
+    }
+
+    .subsImg{
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+/* Medium screens: tablets */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .subsBox{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .subsContent{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .subsContent h2{
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .subsContent p{
+        font-size: 1rem;
+    }
+
+    .subsBtnContainer{
+        margin-top: 1rem;
+    }
+
+    .subsButton{
+        width: 100%;
+        padding: 12px;
+    }
+
+    .subsImg{
+        width: 100%;
+        height: auto;
+    }
+}

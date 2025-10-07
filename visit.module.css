@@ -1,0 +1,158 @@
+.visitContainer{
+    background-color: #E5E7EB;
+    padding-top: 2rem;
+}
+
+.visitBox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 30px 40px;
+}
+
+.visContent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin: 2rem;
+}
+
+
+/* Card design */
+
+.visContent{
+    padding: 20px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 1rem;
+    transition: all 0.3s ease;
+}
+
+/* End of Card design */
+
+/* Button design */
+
+.Visbtn{
+    background-color: #E5E7EB;
+    padding: 10px 20px;
+    color: #000;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+    border: 3px solid black;
+    border-radius: 2px 8px 20px;
+    transition: ease-in-out 0.3s;
+}
+
+.Visbtn:hover{
+    background-color: black;
+    color: #ffff;
+}
+
+/*   End of design */
+
+.visText p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-right: 5rem;
+}
+
+.visShine{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: black;
+    position: relative;
+    background: linear-gradient(90deg, rgb(172,rgb(98, 99, 97), 134), rgb(218, 218, 224));
+    margin-right: 5rem;
+      
+}
+
+.kinImg{
+    border-radius: 11px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/*----------- Responsive Styles -------------*/
+
+
+/* Small screens: mobile */
+
+@media (max-width: 600px) {
+    .visitBox{
+        flex-direction: column-reverse;
+    }
+
+    .visContent{
+        flex-direction: column-reverse;
+        gap: 1rem;
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .kinImg{
+        width: 100%;
+    }
+    
+    .visText p{
+        font-size: 1.2rem;
+        width: 100%;
+        text-align: center;
+    }
+    .visShine{
+        font-size: 0.7rem;
+        margin-left: 3rem;
+        gap: 2;
+        text-align: center;
+    }
+
+    .Visbtn{
+        align-items: center;
+        text-align: center;
+    }
+
+}
+
+
+/* Medium screens: tablets */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .visitBox{
+        flex-direction: column-reverse;
+    }
+    .visContent{
+        flex-direction: column-reverse;
+        gap: 1rem;
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .kinImg{
+        width: 100%;
+    }
+    
+    .visText p{
+        font-size: 1.2rem;
+        width: 100%;
+        text-align: center;
+    }
+    .visShine{
+        font-size: 1rem;
+        margin-left: 4rem;
+    }
+
+   .Visbtn{
+       align-items: center;
+       text-align: center;
+   }
+ 
+
+}
+

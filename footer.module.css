@@ -1,0 +1,131 @@
+/* Footer Styles */
+
+.footer{
+    background-color:  #f8f8f8;
+    color: #333;
+    padding: 30px 40px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+/* Footer Line Styles */
+
+.footerLine{
+    border: none;
+    border-top: 2px solid #ccc;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+/* Footer Container Styles */
+
+.footerContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footerContent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footerSocials{
+    display: flex;
+    gap: 15px;
+}
+
+.footerLinks{
+    display: flex;
+    gap: 15px;
+}
+
+.footerLinks .footerLink{
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transform: transform 0.2s ease;
+}
+
+
+/* footer hover styles */
+
+.footerSocials a:hover{
+    transform: scale(1.2);
+}
+
+
+.footerLinks .footerLink:hover{
+    color: #007bff;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+/* Footer Copyright Styles */
+
+.footerText p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+/*----------- Responsive Styles -------------*/
+
+/* Small screens: mobile */
+
+@media (max-width: 600px) {
+    .footerContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footerContent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footerLinks, .footerSocials {
+        flex-direction: flex-start;
+        align-items: center;
+    }
+
+    .footerLinks .footerLink {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .footerLogoImage{
+        margin-bottom: 2rem;
+    }
+}
+
+
+/* Medium screens: tablets */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .footerContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footerContent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footerLinks, .footerSocials {
+        flex-direction: flex-start;
+        align-items: center;
+    }
+
+
+    .footerLinks .footerLink {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+}
